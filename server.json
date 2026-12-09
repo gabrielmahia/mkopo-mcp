@@ -1,5 +1,5 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gabrielmahia/mkopo-mcp",
   "description": "Demo alternative credit scoring from M-PESA signals. Not a CRB product; synthetic, nothing stored.",
   "repository": {
